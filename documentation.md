@@ -43,4 +43,4 @@ No extensions were removed as only two trusted, essential extensions were instal
 - Memory usage: Optimized
 
 # RESULTS :
-![image alt]()
+![image alt](https://github.com/devyani-oops/Browser-Security/blob/2aa05b6c22fffd0127fda5db5cd49a3ac74ecd53/Screenshot%202025-10-30%20114025.png)
